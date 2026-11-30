@@ -404,6 +404,14 @@
             color: var(--muted);
         }
 
+        .lane-grid-3 {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .teach-list .lane-card p {
+            margin-bottom: 0;
+        }
+
         .footer {
             border-top: 1px solid rgba(16, 19, 34, 0.08);
             padding: 22px 0;
@@ -438,7 +446,8 @@
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .lane-grid {
+            .lane-grid,
+            .lane-grid-3 {
                 grid-template-columns: 1fr;
             }
         }
@@ -475,7 +484,7 @@
                         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                         <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                         <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#teaching">Teaching</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#teaching">Tutoring</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
                 </div>
@@ -735,61 +744,48 @@
                             <div class="project-tags"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Mobile</span><span class="chip">Android</span></div>
                             <span class="project-link">Private repository <i class="bi bi-lock"></i></span>
                         </div>
-                    </article>
-
-                    <article class="project-card reveal d2">
-                        <div class="project-thumb">
-                            <div class="project-thumb-placeholder">
-                                <i class="bi bi-capsule"></i>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <h3>CDMS - Controlled-Drug Monitoring System</h3>
-                            <p>County-wide system that lets prescribers and pharmacists see a patient's controlled-drug history across facilities and flags misuse at the point of care: doctor shopping, early refills, duplicate prescriptions, dangerous combinations and high opioid doses. Modular Django backend with an outbox event bus, JWT auth, audit log and a FHIR R4 interface, plus a React front end and regulator dashboard.</p>
-                            <div class="project-tags"><span class="chip">Django</span><span class="chip">React</span><span class="chip">FHIR R4</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
-                            <a class="project-link" href="https://github.com/Kibet-Rotich/cdms" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal d1">
-                        <div class="project-thumb">
-                            <div class="project-thumb-placeholder">
-                                <i class="bi bi-buildings"></i>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <h3>EquiBill API and C# / .NET Projects</h3>
-                            <p>Progression from C# fundamentals (classes, inheritance, abstract and static classes, pattern matching, exceptions) to EquiBill, an ASP.NET Core Web API that splits property and utility bills across buildings, units and tenants, using controllers, DTOs and Entity Framework Core with SQLite.</p>
-                            <div class="project-tags"><span class="chip">C#</span><span class="chip">.NET 8</span><span class="chip">ASP.NET Core</span><span class="chip">EF Core</span></div>
-                            <a class="project-link" href="https://github.com/Kibet-Rotich/dotnet-projects" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal d2">
-                        <div class="project-thumb">
-                            <div class="project-thumb-placeholder">
-                                <i class="bi bi-cloud-sun"></i>
-                            </div>
-                        </div>
-                        <div class="project-body">
-                            <h3>AgroGuard - Crop and Weather Risk Synthesizer</h3>
-                            <p>FastAPI service that combines crop image analysis with Weather-AI forecasts into a single farm risk score. Weather and image calls run concurrently with async httpx and asyncio.gather, and a TTL cache on the weather routes protects the API quota.</p>
-                            <div class="project-tags"><span class="chip">FastAPI</span><span class="chip">Async Python</span><span class="chip">OpenCV</span><span class="chip">APIs</span></div>
-                            <a class="project-link" href="https://github.com/Kibet-Rotich/agroguard-synthesizer" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
-                        </div>
-                    </article>
-                </div>
+                    </article>                </div>
             </div>
         </section>
 
         <section id="teaching" class="section-block" aria-labelledby="teaching-heading">
             <div class="section-wrap">
                 <div class="about-slab reveal d1 teach-list">
-                    <span class="section-label">Teaching</span>
-                    <h2 id="teaching-heading" class="section-title">What I teach</h2>
-                    <p>Data science and machine learning for practical product use cases.</p>
-                    <p>Programming in C and foundational systems thinking.</p>
-                    <p class="mb-0">Data structures with Python and C++ implementation strategies.</p>
+                    <span class="section-label">Tutoring</span>
+                    <h2 id="teaching-heading" class="section-title">Teaching and tutoring</h2>
+                    <p>I tutor students and working developers one-on-one and in small groups, from first programs to shipping real software. Every engagement ends with a practical project built around the learner's own problem, so the concepts stick because they were used for something real.</p>
+                    <div class="mt-3">
+                        <h3 class="h6 fw-bold mt-3 mb-2">What I teach</h3>
+                        <span class="chip">Software Engineering</span><span class="chip">Object-Oriented Programming</span><span class="chip">C# and .NET</span><span class="chip">FastAPI</span><span class="chip">Vibe Coding</span><span class="chip">Data Science and ML</span><span class="chip">C Programming</span><span class="chip">Data Structures</span>
+                    </div>
+                    <p class="mt-3">Software engineering: breaking a system into modules, designing data models and APIs, testing, version control, and keeping a codebase maintainable as it grows.</p>
+                    <p>Object-oriented programming in C#: classes, encapsulation, inheritance, abstract and static classes, then using them to build real ASP.NET Core APIs.</p>
+                    <p>Backend development with FastAPI: routing, validation, async I/O, calling external APIs and caching.</p>
+                    <p>Vibe coding: building with AI coding assistants productively, from writing clear prompts and specs to reviewing, testing and understanding the code the AI produces.</p>
+                    <p class="mb-0">Data science, machine learning, C programming and data structures in Python and C++.</p>
+
+                    <h3 class="h6 fw-bold mt-4 mb-3">Practical projects with clients</h3>
+                    <div class="lane-grid lane-grid-3">
+                        <article class="lane-card">
+                            <div class="lane-num">SOFTWARE ENGINEERING</div>
+                            <h3>CDMS - Controlled-Drug Monitoring</h3>
+                            <p>A county-wide controlled-drug history and misuse-alert system, built as a modular Django + React application with an event bus, JWT auth, audit log and FHIR R4 interface.</p>
+                            <a class="project-link d-inline-block mt-2" href="https://github.com/Kibet-Rotich/cdms" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
+                        </article>
+                        <article class="lane-card">
+                            <div class="lane-num">OOP AND C#</div>
+                            <h3>EquiBill API</h3>
+                            <p>From C# fundamentals to an ASP.NET Core Web API that splits property and utility bills across buildings, units and tenants with EF Core.</p>
+                            <a class="project-link d-inline-block mt-2" href="https://github.com/Kibet-Rotich/dotnet-projects" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
+                        </article>
+                        <article class="lane-card">
+                            <div class="lane-num">FASTAPI</div>
+                            <h3>AgroGuard Synthesizer</h3>
+                            <p>A FastAPI service that merges crop image analysis with weather forecasts into a farm risk score, using concurrent async calls and caching.</p>
+                            <a class="project-link d-inline-block mt-2" href="https://github.com/Kibet-Rotich/agroguard-synthesizer" target="_blank" rel="noopener noreferrer">View Project <i class="bi bi-arrow-up-right"></i></a>
+                        </article>
+                    </div>
+                    <p class="small mt-3 mb-0">Each project was built with a different client as the hands-on part of their tutoring.</p>
                 </div>
             </div>
         </section>
